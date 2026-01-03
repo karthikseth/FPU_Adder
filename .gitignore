@@ -1,0 +1,9 @@
+# Vivado Junk
+*.log
+*.jou
+*.str
+.Xil/
+32bitfpu.cache/
+32bitfpu.hw/
+32bitfpu.ip_user_files/
+32bitfpu.sim/
